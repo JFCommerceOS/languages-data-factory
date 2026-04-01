@@ -1,0 +1,6 @@
+-r base.txt
+-r worker.txt
+-r ui.txt
+pytest>=8.3
+pytest-asyncio>=0.24
+ruff>=0.6
